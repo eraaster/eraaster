@@ -64,6 +64,7 @@ Period: 2025.05 ~ 2025.09
 | Certificate | Issuer | Acquired |
 | Certificate | Issuer | Acquired |
 |:---|:---|:---:|
+| Certified Kubernetes Application Developer (CKAD) | Linux Foundation | 2026.12.01 |
 | Certified Kubernetes Administrator (CKA) | Linux Foundation | 2026.11.10 |
 | HashiCorp Certified: Terraform Associate | HashiCorp | 2026.07.07 |
 | Kubernetes and Cloud Native Associate (KCNA) | Linux Foundation | 2026.04.05 |
