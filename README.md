@@ -62,7 +62,6 @@ Period: 2025.05 ~ 2025.09
 
 ### ☁️ Cloud & Infra
 | Certificate | Issuer | Acquired |
-| Certificate | Issuer | Acquired |
 |:---|:---|:---:|
 | Certified Kubernetes Application Developer (CKAD) | Linux Foundation | 2026.12.01 |
 | Certified Kubernetes Administrator (CKA) | Linux Foundation | 2026.11.10 |
